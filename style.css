@@ -1,0 +1,10 @@
+i {
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s;
+}
+
+i:hover {
+    color: forestgreen;
+    transform: scale(1.1);
+    transition: transform 0.2s, color 0.2s;
+}
